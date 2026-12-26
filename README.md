@@ -2,7 +2,7 @@
 
 > A reusable Python package giving microservices a common base for logging, configuration, tracing, HTTP and middleware, plus a CLI that loads public aviation and geographic datasets and serves fast lookups.
 
-**Period:** Jul 2023 – Jan 2026 · **Role:** <!-- your role --> · **Team:** <!-- team size -->
+**Period:** Jul 2023 – Jan 2026 · **Role:** Backend Engineer · **Team:** Product engineering team
 
 ## Overview
 
@@ -12,9 +12,9 @@ The package also includes a command-line tool for aviation and geographic refere
 
 ## My contribution
 
-- <!-- what you built or owned -->
-- <!-- what you built or owned -->
-- <!-- what you built or owned -->
+- Built the shared Python package for layered configuration, defensive logging, tracing and resilient HTTP calls
+- Added retries and circuit breakers on outbound calls, and built-in observability for services
+- Built the reference-data CLI with incremental bulk loads, cache-first reads and geospatial proximity lookups
 
 ## Architecture
 
